@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>银行</title>
+    <link rel="stylesheet" href="css/app.css" />
+
+    <style>
+        h1{
+            color: #ffffff;
+            font-size: 50px;
+            text-shadow: 2px 2px 4px #000000;
+            margin-top: 20px;
+            margin-bottom: 20px;
+            text-align: center;
+            font-weight: bold;
+        }
+        /* 流动彩虹 */
+        body {
+            background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);
+            background-size: 400% 400%;
+            animation: gradient 15s ease infinite;
+            background-attachment: fixed;
+        }
+
+        @keyframes gradient {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* 脉动深蓝 */
+        body {
+            background: linear-gradient(135deg, #ffe133, #059bfa, rgba(255, 0, 0, 0.8));
+            background-size: 200% 200%;
+            animation: pulse 10s ease infinite;
+            background-attachment: fixed;
+        }
+
+        @keyframes pulse {
+            0%, 100% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+        }
+
+        input[type=button], input[type=submit], input[type=reset] {
+            font-size: 20px;
+            background-color: #059bfa;
+            border-radius: 20px;
+            border: none;
+            color: #0e0e0e;
+            padding: 16px 32px;
+            text-decoration: none;
+            margin: 20px 20px;
+            cursor: pointer;
+        }
+
+        form{
+            font-size: 20px;
+            /*display: inline-block;*/
+            background: linear-gradient(90deg, #3a7bd5, #00d2ff, #a8ff78);
+            background-attachment: fixed;
+            width: 648px;
+            height: 300px;
+            color: black;
+            align-content: center;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            position: relative;
+            top: 30%;
+            left: 0%;
+            margin: 60px auto 60px auto;
+        }
+        #left_nav {
+            color: #ffffff;
+            line-height:60px;
+            background-color: #20c6f1;
+            height:600px;
+            width:150px;
+            float:left;
+            position: sticky;
+            top: 100px;
+        }
+        #right_nav {
+            color: #ffffff;
+            line-height:60px;
+            background-color: #20c6f1;
+            height:600px;
+            width:150px;
+            float:right;
+            position: sticky;
+            top: 100px;
+        }
+    </style>
+</head>
+
+<body align="center">
+
+   <div id="left_nav">
+        <p>London is the capital city of England. It is the most populous city in the United Kingdom,
+            with a metropolitan area of over 13 million inhabitants.</p>
+    </div>
+        <div id="right_nav">
+            <p>London is the capital city of England. It is the most populous city in the United Kingdom,
+                with a metropolitan area of over 13 million inhabitants.</p>
+        </div>
+        <div>
+            <image src="image/index.png" alt="银行首页" hight="1152px" width="648px"/>
+            <form action="index" method="post">
+        <h1>欢迎来到银行</h1>
+        <input type="submit" name = "login" value="登录"/>
+        <input type="submit" name = "enroll" value="注册"/>
+    </form>
+    </div>
+
+    <div>
+        <image src="image/service.png" alt="服务" hight="1152px" width="648px"/>
+        <image src="image/information.png" alt="个人信息" hight="1152px" width="648px"/>
+        <image src="image/trade.png" alt="商业" hight="1152px" width="648px"/>
+        <image src="image/cooperate.png" alt="合作" hight="1152px" width="648px"/>
+        <image src="image/finance.png" alt="金融理财" hight="1152px" width="648px"/>
+        <image src="image/safe.png" alt="安全" hight="1152px" width="648px"/>
+    </div>
+
+</body>
+</html>

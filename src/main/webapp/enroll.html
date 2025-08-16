@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>注册银行账户</title>
+    <style>
+        /* 流动彩虹 */
+        body {
+            background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);
+            background-size: 400% 400%;
+            animation: gradient 15s ease infinite;
+            background-attachment: fixed;
+        }
+
+        @keyframes gradient {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* 脉动深蓝 */
+        body {
+            background: linear-gradient(135deg, #ffe133, #059bfa, rgba(255, 0, 0, 0.8));
+            background-size: 200% 200%;
+            animation: pulse 10s ease infinite;
+            background-attachment: fixed;
+        }
+
+        @keyframes pulse {
+            0%, 100% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+        }
+        input[type=button], input[type=submit], input[type=reset] {
+            font-size: 20px;
+            background-color: #059bfa;
+            border-radius: 20px;
+            border: none;
+            color: #0e0e0e;
+            padding: 16px 32px;
+            text-decoration: none;
+            margin: 20px 20px;
+            cursor: pointer;
+        }
+        form{
+            font-size: 20px;
+            background: linear-gradient(to bottom right, #A1FFCE, #FAFFD1, #B5FFFC);
+            background-attachment: fixed;
+            width: 648px;
+            height: 400px;
+            color: #0e0e0e;
+            align-content: center;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            position: relative;
+            top: 30%;
+            left: 0%;
+            margin: 60px auto 60px auto;
+        }
+    </style>
+</head>
+<body align="center">
+<form action="enroll" method="post">
+    <h2>银行登录系统</h2><hr><br>
+    用户名:<input type="text" name="username"/><br><br>
+    密码:<input type="password" name="userpwd"/><br><br>
+    再次确认密码:<input type="password" name="reuserpwd"/><br>
+    <br/>
+    <input type="submit" name="commit" value="注册"/>
+</form>
+</body>
+</html>

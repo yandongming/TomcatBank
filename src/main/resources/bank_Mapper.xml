@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="account">
+
+    <insert id="insertUser">
+        insert into bank_user (id, user, password, balance)
+        values (null,#{user}, #{password}, #{balance});
+    </insert>
+
+    <delete id="deleteUser">
+        delete from bank_user where id = #{id};
+    </delete>
+
+    <update id = "updateBalance">
+        update bank_user set balance = #{balance} where id = #{id} and user = #{user} and password = #{password};
+    </update>
+
+    <update id = "updatePassword">
+        update bank_user set password = #{password} where id = #{id} and user = #{user} and balance = #{balance};
+    </update>
+
+    <select id="selectOneUser" resultType="com.bank.pojo.AccountUser">
+        select id,user,password,balance from bank_user where user = #{user};
+    </select>
+
+    <select id="selectAllUser" resultType="com.bank.pojo.AccountUser">
+        select id,user,password,balance from bank_user;
+    </select>
+
+</mapper>
